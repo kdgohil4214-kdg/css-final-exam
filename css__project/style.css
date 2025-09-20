@@ -1,0 +1,35 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;	
+	
+	
+.bo{
+	
+	height:200px;
+	width:200px;
+	background-color:gainsboro;	
+	margin-top:50px
+	margin-right:20px; 
+	margin-bottom:50px
+	margin-left:20px;
+ }
+
+
+.box{
+	border:1px solid red;
+	width:100%;
+	height:100vh;
+	text-align:center;
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-position:center;
+	background-attachment:fixed;
+}
+
+.box1{
+	background-image:url("https://blogger.googleusercontent.com/img/a/AVvXsEgoy-f6JPIiA9ItZDwH4n0C2paRd2qN9vKAlIDf8t7ovkQ3hYmaNA4r6nmkSMJk2BJSS9vz7NupAo20vW2e0xIUjYxhtc5wKll9dtFAxG9x2LFTBCHh8JQJE9ACp0KZePiUIVEHwAUeBGRr9oWlw_qMnnLQpTHHA7RSj-AwG5TISJlA94lWA_I34ov1=s1600-rw");	
+		
+}
+
+}
